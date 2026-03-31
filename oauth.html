@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>PadLive cam</title></head>
+<body style="font-family:sans-serif;text-align:center;padding:60px;background:#0D0D1A;color:white">
+<h2>Authenticating…</h2>
+<script>
+  const fragment = window.location.hash;
+  if (fragment) {
+    window.location.href = "padlivecam://oauth" + fragment;
+  }
+</script>
+</body>
+</html>
